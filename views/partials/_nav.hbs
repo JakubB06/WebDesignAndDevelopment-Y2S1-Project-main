@@ -1,11 +1,10 @@
-
 <nav>
      <ul>
-          <li ><a  class='{{#if state.home}}active{{/if}}' href='/'>Home</a></li>     
-          <li><a class='{{#if state.shop}}active{{/if}}' href='/shop'>Shop</a></li>
-          <li><a class='{{#if state.contact}}active{{/if}}' href='/contact'>Contact</a></li>
-          {{!-- cart.js puts the number of items into data-cart-count --}}
-          <li><a class='{{#if state.cart}}active{{/if}}' href='/cart'>Cart (<span data-cart-count>0</span>)</a></li>
-
+          <div id="mySidenav" class="sidenav">
+          <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+          <a href="/">About</a>
+          <a href="/services">Services</a>
+          <a href="/clients">Clients</a>
+          <a href="/contact">Contact</a>
      </ul>
 </nav>
