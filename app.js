@@ -73,6 +73,13 @@ app.get('/shop', (req, res) => {
   res.render('shop', { state, head, products });
 });
 
+// gallery route
+app.get('/gallery', (req, res) => {
+  const state = { gallery: true };
+  const head = { title: 'Gallery' };
+  res.render('gallery', { state, head });
+});
+
 // product detail route - :id is a route parameter
 // e.g. /product/3 gives req.params.id === '3'
 app.get('/product/:id', (req, res) => {

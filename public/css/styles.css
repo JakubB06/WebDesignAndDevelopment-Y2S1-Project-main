@@ -9,6 +9,34 @@ header {
     padding: 20px;
 }
 
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+.shopButton {
+    background-color: red;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.galleryButton {
+    background-color: blue;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.home-actions {
+    display: flex;
+    gap: 10px;
+}
+
 .cameraIcon {
     width: 60px;
     height: 50px;
@@ -30,6 +58,13 @@ header {
 
 .header-cart {
     margin-left: auto;
+    text-decoration: none;
+    color: black;
+}
+
+.header-CameraStore {
+    text-decoration: none;
+    color: black;
 }
 
 .sidenav {
