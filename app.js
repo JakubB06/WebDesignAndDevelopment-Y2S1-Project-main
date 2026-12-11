@@ -43,7 +43,6 @@ app.use(express.static('public'));
 
 // home page or home route
 app.get('/', (req, res) => {
-
   // set active for navigation
   state={home:true}
   // set specifics for <head>
@@ -71,13 +70,6 @@ app.get('/shop', (req, res) => {
   // pass the whole products array to the "shop" view
   // the view loops over it with {{#each products}}
   res.render('shop', { state, head, products });
-});
-
-// gallery route
-app.get('/gallery', (req, res) => {
-  const state = { gallery: true };
-  const head = { title: 'Gallery' };
-  res.render('gallery', { state, head });
 });
 
 app.get('/about', (req, res) => {
@@ -117,6 +109,18 @@ app.get('/checkout', (req, res) => {
   const state = { cart: true };
   const head = { title: 'Checkout' };
   res.render('checkout', { state, head });
+});
+
+app.get('/login', (req, res) => {
+  const state = { login: true };
+  const head = { title: 'Login' };
+  res.render('login', { state, head });
+});
+
+app.get('/register', (req, res) => {
+  const state = { register: true };
+  const head = { title: 'Register' };
+  res.render('register', { state, head });
 });
 
 
