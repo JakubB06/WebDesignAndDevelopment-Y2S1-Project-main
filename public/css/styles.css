@@ -16,6 +16,14 @@ footer {
     padding: 10px;
 }
 
+form {
+    width: min(100%, 600px);
+    margin: 0 auto;
+    padding: 1rem;
+    box-sizing: border-box;
+
+}
+
 .shopButton {
     background-color: red;
     color: white;
@@ -99,6 +107,34 @@ footer {
   left: 25px;
   font-size: 36px;
   margin-left: 50px;
+}
+
+.staffImage {
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+    border: 2px solid black;
+    object-fit: cover;
+}
+
+.team-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.staff-card {
+    width: 240px;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+}
+
+.staff-card p {
+    margin-bottom: 0;
 }
 
 @media screen and (max-height: 450px) {
